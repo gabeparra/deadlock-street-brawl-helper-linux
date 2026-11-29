@@ -31,6 +31,8 @@ npm run check                              # Lint, typecheck, formatting and tes
 
 ## Linux 🐧
 
+**Status:** Tested on Arch Linux and Kubuntu. This fork is not actively maintained.
+
 This fork adds Linux support (tested on KDE Plasma 6 on Wayland, Deadlock through Steam and Proton). Proton runs the game
 as an XWayland window, so the app runs under XWayland too: it finds the game window over X11, reads it with X11 window
 capture, and reads card names with [tesseract.js](https://github.com/naptha/tesseract.js) instead of Windows OCR. The
